@@ -14,6 +14,11 @@ Use the [Docker Compose walkthrough](/docs/install) for a new single-host instal
 
 On a NAS or in a container manager that doesn't use Compose, start the same image with [`docker run`](/docs/docker#run-with-docker-run). To keep PostgreSQL, Redis, and Meilisearch in containers of their own, use the [advanced Compose file](/docs/docker#run-the-services-in-separate-containers).
 
+For NAS-specific installation options:
+
+- **Unraid:** Install from the official [Unraid Community Applications templates](https://github.com/Silo-Server/unraid-templates).
+- **Synology DSM 7.2-64570 or newer:** A community-maintained native `.spk` package for supported `x86_64` and `armv8` models (including models without Container Manager) is available at [liquidmonks/silo-synology](https://github.com/liquidmonks/silo-synology). This is a third-party package and is not operated or supported by Silo Media L.L.C.
+
 The published Linux container targets x86-64 and arm64, and the walkthrough covers a Linux host. Docker on macOS or Windows adds file-sharing and networking differences, and the Linux GPU instructions do not apply there unchanged. [Run Silo Server on a Mac](/docs/mac) covers the changes for a Mac, including how to convert video with its hardware. To spread Silo across several hosts, see [Transcode nodes](/docs/transcode-nodes) and [Server configuration](/docs/configuration). Native host builds are covered in the server's [development guide](https://github.com/Silo-Server/silo-server/blob/main/DEVELOPMENT.md).
 
 ## What the host needs
